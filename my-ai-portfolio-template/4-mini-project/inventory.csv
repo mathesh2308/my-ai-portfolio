@@ -1,0 +1,71 @@
+sku,product_name,supplier,stock_on_hand,avg_daily_sales,lead_time_days,unit_cost
+SKU-0001,Wireless Mouse,Digital World Traders,69,5.6,7,8176.22
+SKU-0002,USB Keyboard,Apex Components,173,3.1,9,8038.89
+SKU-0003,HDMI Cable,NextGen Supplies,50,2.8,8,9327.8
+SKU-0004,Laptop Stand,Prime Office Systems,10,8.1,2,12412.72
+SKU-0005,USB-C Hub,NextGen Supplies,40,2.0,10,10342.59
+SKU-0006,Bluetooth Speaker,Prime Office Systems,114,17.1,10,4495.03
+SKU-0007,Webcam,Bright Electronics,62,9.0,15,8408.8
+SKU-0008,Headphones,Metro IT Distributors,113,11.7,5,4373.79
+SKU-0009,Power Bank,TechSource India,155,14.5,10,8659.71
+SKU-0010,Phone Charger,Metro IT Distributors,144,11.2,6,5546.72
+SKU-0011,Ethernet Cable,TechSource India,116,9.9,11,2592.64
+SKU-0012,SSD 1TB,Digital World Traders,136,6.7,13,5783.78
+SKU-0013,USB Flash Drive,Apex Components,158,5.4,6,7246.74
+SKU-0014,Monitor 24-inch,NextGen Supplies,143,4.6,9,11091.27
+SKU-0015,Mouse Pad,Apex Components,96,2.8,15,8166.55
+SKU-0016,Laptop Sleeve,NextGen Supplies,121,7.3,15,11667.25
+SKU-0017,Desk Lamp,Prime Office Systems,14,4.4,17,10090.73
+SKU-0018,Wi-Fi Adapter,Bright Electronics,116,11.7,7,9184.41
+SKU-0019,Printer Ink Black,Metro IT Distributors,67,16.0,13,2598.0
+SKU-0020,Printer Paper,Bright Electronics,164,7.1,6,11275.38
+SKU-0021,Mechanical Keyboard,Metro IT Distributors,157,4.7,17,2705.57
+SKU-0022,Gaming Mouse,TechSource India,161,1.2,3,4539.94
+SKU-0023,USB-C Cable,Digital World Traders,148,6.5,11,2471.47
+SKU-0024,Surge Protector,Apex Components,178,10.2,9,2154.05
+SKU-0025,Microphone,Digital World Traders,112,11.8,3,12141.0
+SKU-0026,Router,Apex Components,90,11.8,18,111.96
+SKU-0027,External HDD,NextGen Supplies,82,2.6,11,11341.2
+SKU-0028,Smartphone Case,Prime Office Systems,147,11.0,4,11734.66
+SKU-0029,Screen Protector,Bright Electronics,136,6.9,3,146.02
+SKU-0030,Tablet Stand,Prime Office Systems,88,3.2,18,10317.47
+SKU-0031,Portable SSD,Bright Electronics,60,12.2,11,10000.2
+SKU-0032,Card Reader,Metro IT Distributors,99,9.3,7,9249.29
+SKU-0033,Docking Station,TechSource India,69,7.9,8,3287.45
+SKU-0034,Laptop Battery,Digital World Traders,153,4.6,9,7431.72
+SKU-0035,Cooling Pad,TechSource India,112,4.1,13,5360.85
+SKU-0036,Monitor Cable,Digital World Traders,84,7.5,4,927.08
+SKU-0037,Webcam Cover,Apex Components,14,11.0,2,8192.75
+SKU-0038,Power Strip,NextGen Supplies,81,3.8,17,12394.36
+SKU-0039,Wireless Adapter,Prime Office Systems,102,6.3,11,6636.11
+SKU-0040,Stylus Pen,NextGen Supplies,38,3.1,3,1465.79
+SKU-0041,Bluetooth Earbuds,Prime Office Systems,43,4.3,11,7570.2
+SKU-0042,Smart Watch Band,Bright Electronics,77,1.1,6,1313.28
+SKU-0043,Phone Tripod,Metro IT Distributors,128,8.2,15,616.43
+SKU-0044,Ring Light,TechSource India,139,5.7,3,4084.72
+SKU-0045,Desk Organizer,Metro IT Distributors,142,13.4,2,11189.61
+SKU-0046,Label Printer,TechSource India,177,3.1,17,11653.59
+SKU-0047,Thermal Paper Roll,Digital World Traders,21,6.5,8,658.36
+SKU-0048,Barcode Scanner,Apex Components,63,12.2,9,6534.71
+SKU-0049,Receipt Printer,NextGen Supplies,115,3.9,14,7785.98
+SKU-0050,Network Switch,Apex Components,143,16.2,5,7695.51
+SKU-0051,Patch Cable,NextGen Supplies,139,13.8,13,6704.93
+SKU-0052,Laptop Charger,Prime Office Systems,79,3.1,11,3315.05
+SKU-0053,DisplayPort Cable,Bright Electronics,98,1.4,2,2150.37
+SKU-0054,Graphics Tablet,Metro IT Distributors,6,2.4,10,10839.3
+SKU-0055,Drawing Pen,Bright Electronics,88,14.7,15,2069.7
+SKU-0056,Conference Speaker,Metro IT Distributors,175,13.0,11,11485.4
+SKU-0057,Headset Stand,TechSource India,13,2.4,11,5116.55
+SKU-0058,Cable Clips,Digital World Traders,102,8.7,10,1949.31
+SKU-0059,Laptop Backpack,Apex Components,41,8.4,2,6614.71
+SKU-0060,Screen Cleaning Kit,Digital World Traders,139,5.0,12,2887.58
+SKU-0061,Mini Projector,Apex Components,66,17.2,13,5245.6
+SKU-0062,HDMI Adapter,NextGen Supplies,126,7.7,6,5803.84
+SKU-0063,USB Microphone,Prime Office Systems,140,8.6,14,8947.69
+SKU-0064,Portable Monitor,Bright Electronics,51,1.0,3,6063.03
+SKU-0065,Webcam Stand,Prime Office Systems,131,3.6,5,143.43
+SKU-0066,Keyboard Wrist Rest,Bright Electronics,37,5.9,17,7171.9
+SKU-0067,Mouse Bungee,Metro IT Distributors,17,4.3,15,410.68
+SKU-0068,Laptop Privacy Filter,TechSource India,139,0.9,6,3779.59
+SKU-0069,External DVD Drive,Digital World Traders,161,3.2,3,9169.79
+SKU-0070,USB Extension Cable,TechSource India,112,16.7,10,2879.53
