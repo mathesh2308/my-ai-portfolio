@@ -1,40 +1,32 @@
-# Prompt 03: Zero shot vs Few Shot 
 
-**Task:** Classification - Query , complaint or feedback
+# Prompt 3 – Python Coding
 
-## Zero shot ( before )
-```
-Classify as complaint , query or a feedback
-"My order has not arrived"
-```
+## Before Prompt
+Write Python code for inventory.
 
-## Few shot (after)
-```
-Classify as complaint , query or feedback.
-"Where is my invoice?" -> query
-"Great service , thanks !" -> feedback
-"Item arrived broken" - > complaint
+## After Prompt
+Act as an experienced Python developer.
 
-user-message-to-classify : "My order has not arrived
-```
+Create a Python program that:
+1. Reads inventory data from a CSV file.
+2. Checks current stock.
+3. Calculates average daily sales.
+4. Calculates days of stock remaining.
+5. Identifies products that need reordering.
+6. Displays the results using Pandas.
 
-## Scores (1 to 5)
-| Tool | Version | Relevance | Format | Tone | Accuracy |
-|------|---------|-----------|--------|------|----------|
-| ChatGPT | zero |  |  |  |  |
-| ChatGPT | after |  |  |   |   |
-| Gemini | zero |  5| 5 |  5| 5  |
-| Gemini | Few |  5 | 5 | 5 | 5 |
-| Claude | zero |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | zero |  |  |  |  |
-| Copilot | after |  |  |  |  |
+Requirements:
+- Use meaningful variable names.
+- Include comments.
+- Handle missing values.
+- Explain how the program works.
 
-## Failure observed
+## Expected AI Output
+A Python program using Pandas to load inventory.csv, calculate stock coverage and identify products requiring replenishment.
 
-## Change made
+## Score
+Before prompt: 2/5
+After prompt: 5/5
 
-## Result after change
-Improved / No change / Worse
-
-## Honest conclusion
+## Learning
+Detailed instructions help AI generate more accurate and structured code.
