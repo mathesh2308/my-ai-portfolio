@@ -1,31 +1,28 @@
-# Day 2 Score Sheet
 
-## Summary of my 5 prompts
-| Prompt | Best tool | Before avg | After avg | Improved? |
-|--------|-----------|-----------|-----------|-----------|
-| prompt-01 |  |  |  |  |
-| prompt-02 |  |  |  |  |
-| prompt-03 |  |  |  |  |
-| prompt-04 |  |  |  |  |
-| prompt-05 |  |  |  |  |
+# Criterion 2 – Prompt Engineering Score Sheet
 
-## Prompt patterns at scale (10 emails)
-| Tool | Outputs in the correct format (out of 10) | Correct labels (out of 10) |
-|------|-------------------------------------------|----------------------------|
-| ChatGPT |  |  |
-| Gemini |  |  |
-| Claude |  |  |
-| Copilot |  |  |
+**Student Name:** Mathesh Am  
+**Course:** SIST Phase 3 – Technical Training
 
-## Break it on purpose (conflicting constraints)
-| Tool | What it did (asked, explained, ignored a rule) |
-|------|-----------------------------------------------|
-| ChatGPT |  |
-| Gemini |  |
-| Claude |  |
-| Copilot |  |
+## Prompt Evaluation
 
-## Responsible AI checklist
-- [ ] I verified facts against a trusted source
-- [ ] I did not paste personal or confidential data
-- [ ] I recorded where the AI failed, not only where it worked
+| No. | Prompt Topic | Before Score | After Score |
+|---|---|---:|---:|
+| 1 | Professional Email Writing | 2/5 | 5/5 |
+| 2 | Text Summarization | 2/5 | 5/5 |
+| 3 | Python Coding | 2/5 | 5/5 |
+| | **Total** | **6/15** | **15/15** |
+
+## Evaluation Criteria
+
+1. Clarity of instructions.
+2. Relevant context.
+3. Specific requirements.
+4. Expected output format.
+5. Accuracy and usefulness.
+
+## Learning Outcome
+
+I learned that improving prompts with clear instructions, context and expected output requirements helps generate better AI responses.
+
+**Note:** Scores are illustrative self-assessments and should be adjusted based on actual prompt testing.
